@@ -67,6 +67,10 @@ const COMPENSATION_DATA: CompensationEntry[] = [
     extra: () => <>Consultancy: 1,680,000 JPY</>,
     month: 4,
   },
+  {
+    ...quickEntry(2026, 1650, 0),
+    extra: () => <>Consultancy: 2,160,000 JPY</>,
+  },
 ];
 
 export default async function SalaryPage() {
