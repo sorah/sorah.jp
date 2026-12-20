@@ -54,4 +54,5 @@ next-env.d.ts
 /.cache
 
 /data/deb.yml
-/public/data/fetch/
+/public/data/fetch/*.json
+!/public/data/fetch/ongeki_songs.json
